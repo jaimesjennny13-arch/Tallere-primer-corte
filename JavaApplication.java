@@ -69,6 +69,6 @@ public class JavaApplication {
     } else if (b3 == b1 + b2) {JOptionPane.showInputMessageDialog(null, 
             "el numero " + b3 + " es el resultadp de la suma de " + b1 + " y " + b2);
 
-    } else { JOptionPane.showMessageDialog(null, "Ninguno de los números es la suma de los otros dos.");
+    } else { JOptionPane.showInputMessageDialog(null, "Ninguno de los números es la suma de los otros dos.");
     }   
     
