@@ -56,7 +56,19 @@ public class JavaApplication {
     }
     
     public static void ejercicio5() {
-        
-        
-    }
-}
+        int b1 = Integer.parseInt(JOptionPane.showInputDialog("ingrese un numero"));
+        int b2 = Integer.parseInt(JOptionPane.showInputDialog("ingrese un numero"));
+        int b3 = Integer.parseInt(JOptionPane.showInputDialog("ingrese un numero"));
+
+    if (b1 == b2 + b3) {JOptionPane.showInputMessageDialog(null, 
+            "el numero " + b1 + " es el resultado de la suma de " + b2 + " y " + b3);
+
+    } else if (b2 == b1 + b3) {JOptionPane.showInputMessageDialog(null, 
+            "el numero " + b2 + " es el resultadp de la suma de " + b1 + " y " + b3);
+
+    } else if (b3 == b1 + b2) {JOptionPane.showInputMessageDialog(null, 
+            "el numero " + b3 + " es el resultadp de la suma de " + b1 + " y " + b2);
+
+    } else { JOptionPane.showMessageDialog(null, "Ninguno de los números es la suma de los otros dos.");
+    }   
+    
